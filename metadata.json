@@ -1,0 +1,6 @@
+{
+  "name": "Política de Privacidade - Jogo ao Vivo Hoje",
+  "description": "Política de Privacidade oficial para o aplicativo Jogo ao Vivo Hoje, adequada para a Google Play Store e rede de anúncios Google AdMob.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
